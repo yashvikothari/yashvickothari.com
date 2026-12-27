@@ -19,3 +19,7 @@
 #     use_lockfile = true
 #   }
 # }
+terraform {
+  backend "s3" {}
+}
+
