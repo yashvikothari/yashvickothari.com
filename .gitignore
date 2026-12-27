@@ -26,6 +26,7 @@ pnpm-debug.log*
 **/*.tfplan
 **/*.tfvars
 !**/*.tfvars.example
+**/backend.hcl
 crash.log
 crash.*.log
 override.tf
