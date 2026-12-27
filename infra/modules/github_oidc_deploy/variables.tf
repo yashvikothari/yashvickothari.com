@@ -18,3 +18,9 @@ variable "create_oidc_provider" {
   description = "Create the GitHub OIDC provider. Set false to look up the provider that already exists in this account."
   default     = true
 }
+
+variable "github_oidc_subject" {
+  type        = string
+  description = "Optional custom GitHub OIDC sub claim override."
+  default     = null
+}

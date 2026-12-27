@@ -24,4 +24,6 @@ module "github_deploy" {
   bucket_arn           = module.site_bucket.bucket_arn
   distribution_id      = module.edge.distribution_id
   create_oidc_provider = var.create_oidc_provider
+  github_oidc_subject = var.github_oidc_subject
+
 }

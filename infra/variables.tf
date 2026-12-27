@@ -42,3 +42,10 @@ variable "create_oidc_provider" {
   description = "Create the GitHub Actions OIDC provider. Set false when this AWS account already trusts token.actions.githubusercontent.com."
   default     = true
 }
+
+variable "github_oidc_subject" {
+  type        = string
+  description = "Optional custom GitHub OIDC sub claim override."
+  default     = null
+}
+
