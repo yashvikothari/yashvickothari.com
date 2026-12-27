@@ -1,0 +1,40 @@
+---
+import { formatDate } from '../lib/format';
+import type { Writing } from '../lib/types';
+
+interface Props {
+  post: Writing;
+  level?: 'h2' | 'h3';
+}
+
+const { post, level = 'h2' } = Astro.props;
+const Heading = level === 'h3' ? 'h3' : 'h2';
+const search = [post.title, post.description, post.source, ...post.tags].join(' ').toLowerCase();
+---
+
+<article
+  class="border-b border-line py-5"
+  data-source={post.source}
+  data-search={search}
+>
+  <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+    <time datetime={post.pubDate}>{formatDate(post.pubDate)}</time>
+    <span class="border border-line px-2 py-0.5">{post.source}</span>
+    {post.external && <span>External</span>}
+  </div>
+  <Heading class="mt-2 text-xl font-semibold text-ink">
+    {
+      post.external ? (
+        <a href={post.href} target="_blank" rel="noopener noreferrer" class="hover:underline">
+          {post.title}
+          <span class="sr-only"> (opens in a new tab)</span>
+        </a>
+      ) : (
+        <a href={post.href} class="hover:underline">
+          {post.title}
+        </a>
+      )
+    }
+  </Heading>
+  {post.description && <p class="mt-2 text-sm leading-6 text-muted">{post.description}</p>}
+</article>

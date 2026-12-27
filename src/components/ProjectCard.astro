@@ -1,0 +1,53 @@
+---
+import LiteYouTube from './LiteYouTube.astro';
+import { filled, isExternalLink } from '../lib/format';
+import type { Project } from '../lib/types';
+
+interface Props {
+  project: Project;
+  level?: 'h2' | 'h3';
+}
+
+const { project, level = 'h2' } = Astro.props;
+const Heading = level === 'h3' ? 'h3' : 'h2';
+const actions = [
+  { href: project.liveUrl, label: 'Live App' },
+  { href: project.githubUrl, label: 'GitHub' },
+  { href: project.articleUrl, label: 'Read Article' },
+].filter((action) => filled(action.href));
+---
+
+<article data-category={project.category} class="flex h-full flex-col border border-line bg-paper p-5">
+  <div class="flex items-center justify-between gap-3 text-xs text-muted">
+    <p class="font-medium tracking-wide">{project.badge}</p>
+    <p>{project.category}</p>
+  </div>
+  <Heading class="mt-3 text-xl font-semibold text-ink">{project.title}</Heading>
+  <p class="mt-2 flex-1 text-sm leading-6 text-muted">{project.summary}</p>
+  {filled(project.youtubeId) && <LiteYouTube id={project.youtubeId.trim()} title={project.title} />}
+  <ul class="mt-4 flex flex-wrap gap-2">
+    {
+      project.tech.map((tag) => (
+        <li class="border border-line px-2 py-1 text-xs text-muted">{tag}</li>
+      ))
+    }
+  </ul>
+  {
+    actions.length > 0 && (
+      <div class="mt-4 flex flex-wrap gap-2">
+        {actions.map((action) => (
+          <a
+            href={action.href}
+            class="border border-ink px-3 py-2 text-sm font-medium text-ink hover:bg-ink hover:text-paper"
+            {...(isExternalLink(action.href)
+              ? { target: '_blank', rel: 'noopener noreferrer' }
+              : {})}
+          >
+            {action.label}
+            {isExternalLink(action.href) && <span class="sr-only"> (opens in a new tab)</span>}
+          </a>
+        ))}
+      </div>
+    )
+  }
+</article>

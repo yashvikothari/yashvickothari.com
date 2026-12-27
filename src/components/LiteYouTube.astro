@@ -1,0 +1,64 @@
+---
+interface Props {
+  id: string;
+  title: string;
+}
+
+const { id, title } = Astro.props;
+const safe = /^[\w-]{6,20}$/.test(id);
+const thumb = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+---
+
+{
+  safe && (
+    <div class="mt-4" data-youtube-root>
+      <button
+        type="button"
+        class="group relative block w-full overflow-hidden border border-line bg-ink text-left"
+        data-youtube-id={id}
+        data-youtube-title={title}
+        aria-label={`Play video: ${title}`}
+      >
+        <img
+          src={thumb}
+          alt=""
+          width="480"
+          height="360"
+          loading="lazy"
+          decoding="async"
+          class="aspect-video w-full object-cover"
+        />
+        <span class="absolute inset-0 grid place-items-center">
+          <span class="bg-accent px-3 py-2 text-sm font-semibold text-ink">Play</span>
+        </span>
+      </button>
+    </div>
+  )
+}
+
+<script>
+  const idPattern = /^[\w-]{6,20}$/;
+
+  function setup(root: HTMLElement) {
+    if (root.dataset.ready === 'true') return;
+    root.dataset.ready = 'true';
+    root.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const button = target.closest('button[data-youtube-id]');
+      if (!(button instanceof HTMLButtonElement) || !root.contains(button)) return;
+      const videoId = button.dataset.youtubeId ?? '';
+      if (!idPattern.test(videoId)) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1`;
+      iframe.title = button.dataset.youtubeTitle || 'YouTube video';
+      iframe.allow =
+        'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      iframe.className = 'aspect-video w-full border border-line';
+      button.replaceWith(iframe);
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-youtube-root]').forEach(setup);
+</script>

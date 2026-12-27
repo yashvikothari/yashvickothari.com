@@ -1,0 +1,81 @@
+---
+import WritingItem from './WritingItem.astro';
+import { writingSources } from '../lib/writing';
+import type { Writing } from '../lib/types';
+
+interface Props {
+  posts: Writing[];
+}
+
+const { posts } = Astro.props;
+---
+
+<div data-blog-browser>
+  <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter by source">
+      {
+        writingSources.map((source) => (
+          <button
+            type="button"
+            data-source-filter={source}
+            aria-pressed={source === 'All' ? 'true' : 'false'}
+            class="border border-line px-3 py-2 text-sm text-ink aria-pressed:border-ink aria-pressed:bg-accent aria-pressed:font-semibold"
+          >
+            {source}
+          </button>
+        ))
+      }
+    </div>
+    <div class="w-full sm:max-w-xs">
+      <label class="sr-only" for="blog-search">Search writing</label>
+      <input
+        id="blog-search"
+        type="search"
+        data-blog-search
+        placeholder="Search titles and summaries"
+        class="w-full border border-line bg-paper px-3 py-2 text-sm text-ink placeholder:text-muted"
+      />
+    </div>
+  </div>
+  <div class="mt-4">
+    {posts.map((post) => <WritingItem post={post} />)}
+  </div>
+  <p data-empty hidden class="mt-6 text-sm text-muted">No posts match this filter.</p>
+</div>
+
+<script>
+  function setup(root: HTMLElement) {
+    if (root.dataset.ready === 'true') return;
+    root.dataset.ready = 'true';
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-source-filter]')];
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-source]')];
+    const input = root.querySelector<HTMLInputElement>('[data-blog-search]');
+    const empty = root.querySelector<HTMLElement>('[data-empty]');
+    let source = 'All';
+
+    const apply = () => {
+      const query = (input?.value ?? '').trim().toLowerCase();
+      for (const button of buttons) {
+        button.setAttribute('aria-pressed', String(button.dataset.sourceFilter === source));
+      }
+      for (const card of cards) {
+        const sourceOk = source === 'All' || card.dataset.source === source;
+        const text = card.dataset.search ?? '';
+        card.hidden = !sourceOk || (query.length > 0 && !text.includes(query));
+      }
+      if (empty) empty.hidden = cards.some((card) => !card.hidden);
+    };
+
+    root.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const button = target.closest<HTMLButtonElement>('[data-source-filter]');
+      if (!button || !root.contains(button)) return;
+      source = button.dataset.sourceFilter || 'All';
+      apply();
+    });
+    input?.addEventListener('input', apply);
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-blog-browser]').forEach(setup);
+</script>

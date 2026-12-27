@@ -1,0 +1,742 @@
+[
+  {
+    "title": "The pipeline is the perimeter. Securing your production VPC means nothing if your build server holds plaintext secrets. Read my guide on CI/CD & PaaS security: https://dev.to/yashvikothari/cicd-and-paas-security-preventing-credential-theft-bok",
+    "description": "CI/CD and PaaS Security: Preventing Credential Theft ...",
+    "pubDate": "2026-11-13T21:12:05.000Z",
+    "url": "https://dev.to/yashvikothari/the-pipeline-is-the-perimeter-securing-your-production-vpc-means-nothing-if-your-build-server-1ipf",
+    "source": "Dev.to",
+    "tags": [
+      "cicd",
+      "cybersecurity",
+      "devops",
+      "security"
+    ]
+  },
+  {
+    "title": "CI/CD and PaaS Security: Preventing Credential Theft",
+    "description": "The Pipeline is the Perimeter: A CI/CD and PaaS Credential-Hardening Guide Engineering...",
+    "pubDate": "2026-11-13T20:53:48.000Z",
+    "url": "https://dev.to/yashvikothari/cicd-and-paas-security-preventing-credential-theft-bok",
+    "source": "Dev.to",
+    "tags": [
+      "security",
+      "devops",
+      "cloud",
+      "cicd"
+    ]
+  },
+  {
+    "title": "Lovable Data Leak 2026: 24,664 AI Apps Exposed 80,000+ User Records via Supabase",
+    "description": "The $0 Security Breach: How 24,664 AI-Built Apps Leaked Your Passport Number A Cloud Security...",
+    "pubDate": "2026-11-03T21:46:58.000Z",
+    "url": "https://dev.to/yashvikothari/lovable-data-leak-2026-24664-ai-apps-exposed-80000-user-records-via-supabase-2l7a",
+    "source": "Dev.to",
+    "tags": [
+      "lowcode",
+      "security",
+      "supabase",
+      "cloud"
+    ]
+  },
+  {
+    "title": "How a Marketing Manager Deployed a Production Data Leak in 4 Minutes (And Why Your Scanner Missed It)",
+    "description": "Code is Now Free. Security Architecture is Still Expensive. AI lets anyone ship to production on...",
+    "pubDate": "2026-11-03T20:54:34.000Z",
+    "url": "https://dev.to/yashvikothari/how-a-marketing-manager-deployed-a-production-data-leak-in-4-minutes-and-why-your-scanner-missed-4nph",
+    "source": "Dev.to",
+    "tags": [
+      "cspm",
+      "cnapp",
+      "vercel",
+      "misconfigurations"
+    ]
+  },
+  {
+    "title": "What Is the Storm-3168 Azure Service Principal Attack and How Do You Detect It?",
+    "description": "Storm-3168: How One Compromised Service Principal Can Put an Entire Cloud Environment at...",
+    "pubDate": "2026-11-03T20:01:31.000Z",
+    "url": "https://dev.to/yashvikothari/what-is-the-storm-3168-azure-service-principal-attack-and-how-do-you-detect-it-8jk",
+    "source": "Dev.to",
+    "tags": [
+      "security",
+      "azure",
+      "devops",
+      "cloud"
+    ]
+  },
+  {
+    "title": "Binance Hack: DevSecOps Lessons from the $6.34B Breach",
+    "description": "A Poisoned Homebrew Install, a Fake Job Interview, and a $6.34 Billion Lesson in Cloud...",
+    "pubDate": "2026-11-03T18:15:18.000Z",
+    "url": "https://dev.to/yashvikothari/binance-hack-devsecops-lessons-from-the-634b-breach-24kb",
+    "source": "Dev.to",
+    "tags": [
+      "devsecops",
+      "cloudcomputing",
+      "cybersecurity",
+      "devops"
+    ]
+  },
+  {
+    "title": "Linux Navigation for Beginners: Master cd, mkdir and tree",
+    "description": "Learn Linux navigation with cd, mkdir and tree. Master directory shortcuts, file paths, and folder structures with practical examples.",
+    "pubDate": "2026-11-02T12:16:29.000Z",
+    "url": "https://yashvikothari.hashnode.dev/linux-navigation-for-beginners-cd-mkdir-tree",
+    "source": "Hashnode",
+    "tags": [
+      "Linux",
+      "linux for beginners",
+      "command line",
+      "Devops",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "title": "Your First Linux Login: 6 Commands Every Future Cloud Engineer Must Know",
+    "description": "Learn 6 essential Linux commands for beginners. Master your first login, hidden files, paths, and file handling with hands-on Cloud Ops labs.",
+    "pubDate": "2026-11-02T08:16:35.000Z",
+    "url": "https://yashvikothari.hashnode.dev/first-linux-login-commands",
+    "source": "Hashnode",
+    "tags": [
+      "linux for beginners",
+      "Cloud Computing",
+      "Devops",
+      "System administration",
+      "Linux",
+      "Bash"
+    ]
+  },
+  {
+    "title": "How to Lock Down Google Cloud in 9 Steps Using Custom IAM Roles (GSP190 Hands-On Guide)",
+    "description": "Stop granting broad Editor access. Learn how to create, update, and manage least-privilege custom IAM roles in Google Cloud with YAML & gcloud.",
+    "pubDate": "2026-10-30T17:59:53.000Z",
+    "url": "https://yashvikothari.hashnode.dev/google-cloud-custom-iam-roles-gsp190",
+    "source": "Hashnode",
+    "tags": [
+      "GCP",
+      "google cloud",
+      "cloud security",
+      "Devops",
+      "IAM",
+      "Cloud Computing",
+      "YAML",
+      "Linux",
+      "cli",
+      "gcloud"
+    ]
+  },
+  {
+    "title": "Google Cloud IAM with gcloud: Complete Hands-On Lab Guide (GSP647)",
+    "description": "Learn Google Cloud IAM with gcloud. Manage configurations, assign roles, create service accounts, and deploy Compute Engine VMs in GSP647.",
+    "pubDate": "2026-10-27T16:05:02.000Z",
+    "url": "https://yashvikothari.hashnode.dev/configure-iam-permissions-google-cloud-gsp647",
+    "source": "Hashnode",
+    "tags": [
+      "google cloud",
+      "IAM",
+      "Devops",
+      "cloud security",
+      "service account",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "title": "Google Cloud Service Accounts and IAM Roles: Step-by-Step Hands-On Lab (GSP199)",
+    "description": "Learn to create Google Cloud service accounts, assign IAM roles, configure Compute Engine, and query BigQuery in this hands-on GSP199 guide.",
+    "pubDate": "2026-10-27T12:11:10.000Z",
+    "url": "https://yashvikothari.hashnode.dev/google-cloud-service-accounts-iam-roles-hands-on-lab-gsp199",
+    "source": "Hashnode",
+    "tags": [
+      "google cloud",
+      "IAM",
+      "service account",
+      "cloud security",
+      "Devops",
+      "Cloud Computing",
+      "bigquery"
+    ]
+  },
+  {
+    "title": "Google Cloud Compute Challenge Lab: Build a Web Server Without Writing Application Code",
+    "description": "Complete The Basics of Google Cloud Compute Challenge Lab. Create a Cloud Storage bucket, configure a VM, attach a persistent disk, and install NGINX.",
+    "pubDate": "2026-10-26T15:57:45.000Z",
+    "url": "https://yashvikothari.hashnode.dev/google-cloud-compute-challenge-lab-solution",
+    "source": "Hashnode",
+    "tags": [
+      "google cloud",
+      "GCP",
+      "nginx",
+      "Cloud Computing",
+      "Devops",
+      "storage",
+      "Linux"
+    ]
+  },
+  {
+    "title": "How to Host a Web App on Google Cloud Compute Engine (and Scale It)",
+    "description": "Learn to deploy and scale a web app on Google Cloud Compute Engine using load balancing, managed instance groups, autoscaling, and Cloud CDN.",
+    "pubDate": "2026-10-25T10:01:03.000Z",
+    "url": "https://yashvikothari.hashnode.dev/host-web-app-google-cloud-compute-engine",
+    "source": "Hashnode",
+    "tags": [
+      "GCP",
+      "google cloud",
+      "Cloud Computing",
+      "Devops",
+      "autoscaling",
+      "CDN",
+      "auto-healing",
+      "SRE",
+      "Load Balancing"
+    ]
+  },
+  {
+    "title": "How to Create and Attach a Persistent Disk in Google Cloud: Step-by-Step Guide",
+    "description": "how to create a 200 GB Google Cloud Persistent Disk, attach it to a Compute Engine VM, format it, mount it on Linux, and preserve data after a reboot.",
+    "pubDate": "2026-10-25T04:47:17.000Z",
+    "url": "https://yashvikothari.hashnode.dev/google-cloud-persistent-disk-create-attach-mount",
+    "source": "Hashnode",
+    "tags": [
+      "google cloud",
+      "persistent-disk",
+      "GCP",
+      "storage",
+      "Linux",
+      "Devops",
+      "Cloud Computing",
+      "attach disk to vm",
+      "mount persistent disk"
+    ]
+  },
+  {
+    "title": "How to Create a Virtual Machine on Google Cloud and Deploy an NGINX Web Server - The Basics of Google Cloud Compute",
+    "description": "Learn how to create a Google Cloud VM, install NGINX, configure HTTP access, and deploy servers using Compute Engine and gcloud CLI.",
+    "pubDate": "2026-10-24T17:52:02.000Z",
+    "url": "https://yashvikothari.hashnode.dev/how-to-create-a-virtual-machine-on-google-cloud-and-deploy-an-nginx-web-server-the-basics-of-google-cloud-compute",
+    "source": "Hashnode",
+    "tags": [
+      "nginx",
+      "google cloud",
+      "virtual machine",
+      "Linux",
+      "Devops",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "title": "29 Notable Cloud & DevOps Professionals from India to Follow in 2026",
+    "description": "India has one of the world's largest and fastest-growing cloud, DevOps, Kubernetes, and cloud-native...",
+    "pubDate": "2026-09-29T20:36:01.000Z",
+    "url": "https://dev.to/aws-builders/29-notable-cloud-devops-professionals-from-india-to-follow-in-2026-njn",
+    "source": "Dev.to",
+    "tags": [
+      "cloud",
+      "devops",
+      "linux",
+      "kubernetes"
+    ]
+  },
+  {
+    "title": "Phase 1 HTML",
+    "description": "Phase 1 HTML Don't spend months here. Learn enough to create a webpage without copying a...",
+    "pubDate": "2026-09-22T10:37:56.000Z",
+    "url": "https://dev.to/yashvikothari/phase-1-html-4j0o",
+    "source": "Dev.to",
+    "tags": [
+      "beginners",
+      "frontend",
+      "html",
+      "webdev"
+    ]
+  },
+  {
+    "title": "Phase 0 Understanding how websites work",
+    "description": "Phase 0 Understand how websites work Before writing code, understand these concepts. Learn: What is a...",
+    "pubDate": "2026-09-17T08:42:41.000Z",
+    "url": "https://dev.to/yashvikothari/phase-0-understanding-how-websites-work-38od",
+    "source": "Dev.to",
+    "tags": [
+      "webdev",
+      "fullstack",
+      "website",
+      "mern"
+    ]
+  },
+  {
+    "title": "Hands-On Lab Guide: L1 Support Engineer Skills",
+    "description": "🛠️ Hands-On Lab Guide: L1 Support Engineer Skills Lab 1: Windows Server + IIS...",
+    "pubDate": "2026-08-17T09:36:54.000Z",
+    "url": "https://dev.to/aws-builders/hands-on-lab-guide-l1-support-engineer-skills-3pi7",
+    "source": "Dev.to",
+    "tags": [
+      "cloud",
+      "devops",
+      "webapp",
+      "database"
+    ]
+  },
+  {
+    "title": "The L1 Support Engineer Nobody Talks About (But Every Company Desperately Needs)",
+    "description": "The L1 Support Engineer Nobody Talks About (But Every Company Desperately Needs) How to...",
+    "pubDate": "2026-08-17T08:52:29.000Z",
+    "url": "https://dev.to/yashvikothari/the-l1-support-engineer-nobody-talks-about-but-every-company-desperately-needs-203o",
+    "source": "Dev.to",
+    "tags": [
+      "debugging",
+      "cloud",
+      "devops",
+      "application"
+    ]
+  },
+  {
+    "title": "How to Think Like a System Administrator: The Practical Interview Playbook",
+    "description": "At 11:00 PM, the phone rings. A client says: “The website is down.” This is where a junior...",
+    "pubDate": "2026-08-12T11:33:27.000Z",
+    "url": "https://dev.to/yashvikothari/how-to-think-like-a-system-administrator-the-practical-interview-playbook-2ppc",
+    "source": "Dev.to",
+    "tags": [
+      "linux",
+      "devops",
+      "sysadmin",
+      "interviewprep"
+    ]
+  },
+  {
+    "title": "The Linux Server Administrator’s Modern Survival Guide: Cloud, Docker, Git, CI/CD and Production Infrastructure",
+    "description": "The Linux Server Administrator’s Modern Survival Guide: Cloud, Docker, Git, CI/CD and...",
+    "pubDate": "2026-08-12T11:29:38.000Z",
+    "url": "https://dev.to/yashvikothari/the-linux-server-administrators-modern-survival-guide-cloud-docker-git-cicd-and-production-3lgp",
+    "source": "Dev.to",
+    "tags": [
+      "cloud",
+      "docker",
+      "git",
+      "cicd"
+    ]
+  },
+  {
+    "title": "Linux Server Monitoring, Backup, Security & Troubleshooting: The Practical SysAdmin Playbook",
+    "description": "Linux Server Monitoring, Backup, Security &amp; Troubleshooting Guide Learn practical...",
+    "pubDate": "2026-08-12T11:24:59.000Z",
+    "url": "https://dev.to/yashvikothari/linux-server-monitoring-backup-security-troubleshooting-the-practical-sysadmin-playbook-43nb",
+    "source": "Dev.to",
+    "tags": [
+      "linux",
+      "monitoring",
+      "security",
+      "backup"
+    ]
+  },
+  {
+    "title": "MySQL & MariaDB Database Administration",
+    "description": "MySQL &amp; MariaDB Database Administration: The Practical Guide Every Linux/DevOps Engineer...",
+    "pubDate": "2026-08-12T11:19:23.000Z",
+    "url": "https://dev.to/yashvikothari/mysql-mariadb-database-administration-4pcc",
+    "source": "Dev.to",
+    "tags": [
+      "linux",
+      "database",
+      "mysql",
+      "mariadb"
+    ]
+  },
+  {
+    "title": "DNS, SSL & PHP on Linux: Practical DevOps Guide",
+    "description": "DNS, SSL &amp; PHP on Linux: A Practical Guide for DevOps Engineers Learn DNS records,...",
+    "pubDate": "2026-08-12T11:15:34.000Z",
+    "url": "https://dev.to/yashvikothari/dns-ssl-php-on-linux-practical-devops-guide-fkk",
+    "source": "Dev.to",
+    "tags": [
+      "dns",
+      "ssl",
+      "php",
+      "linux"
+    ]
+  },
+  {
+    "title": "Apache vs Nginx: Linux Web Server Administration Guide",
+    "description": "Apache vs Nginx: Which Web Server Should a DevOps Engineer Learn? Most people learning DevOps jump...",
+    "pubDate": "2026-08-12T10:35:49.000Z",
+    "url": "https://dev.to/yashvikothari/apache-vs-nginx-linux-web-server-administration-guide-2k36",
+    "source": "Dev.to",
+    "tags": [
+      "linux",
+      "nginx",
+      "cloudcomputing",
+      "devops"
+    ]
+  },
+  {
+    "title": "Linux Server Administration: The Skills That Actually Make You Dangerous in Production",
+    "description": "Linux Server Administration: The Skills That Actually Make You Dangerous in...",
+    "pubDate": "2026-08-12T08:57:53.000Z",
+    "url": "https://dev.to/yashvikothari/linux-server-administration-the-skills-that-actually-make-you-dangerous-in-production-47h6",
+    "source": "Dev.to",
+    "tags": [
+      "linux",
+      "cloud",
+      "devops",
+      "security"
+    ]
+  },
+  {
+    "title": "No Canvas. No SVG. No JavaScript. Just CSS and a Pressure Cooker Full of Pasta.",
+    "description": "This is a submission for Frontend Challenge - Comfort Food Edition, CSS Art. ...",
+    "pubDate": "2026-08-06T14:04:33.000Z",
+    "url": "https://dev.to/yashvikothari/no-canvas-no-svg-no-javascript-just-css-and-a-pressure-cooker-full-of-pasta-1obb",
+    "source": "Dev.to",
+    "tags": [
+      "frontendchallenge",
+      "devchallenge",
+      "css"
+    ]
+  },
+  {
+    "title": "AWS Storage Gateway(Hybrid Storage Solution)",
+    "description": "AWS Storage Gateway and its architecture Which type of storage gateway to use for your use case, and...",
+    "pubDate": "2026-01-04T04:59:22.000Z",
+    "url": "https://dev.to/aws-builders/aws-storage-gatewayhybrid-storage-solution-4c2k",
+    "source": "Dev.to",
+    "tags": [
+      "storage",
+      "aws",
+      "gateway",
+      "onprem"
+    ]
+  },
+  {
+    "title": "Prometheus + Grafana: Required Monitoring Stack",
+    "description": "Prometheus & Grafana beat CloudWatch for multi-cloud monitoring. Pull-based metrics, PromQL queries, node exporters, and cost savings.",
+    "pubDate": "2025-12-27T15:28:44.000Z",
+    "url": "https://yashvikothari.hashnode.dev/prometheus-grafana-required-monitoring-stack",
+    "source": "Hashnode",
+    "tags": [
+      "#prometheus",
+      "Grafana",
+      "#CloudWatch",
+      "monitoring",
+      "observability",
+      "Devops",
+      "SRE"
+    ]
+  },
+  {
+    "title": "Secure Identity and Access Management with AWS IAM",
+    "description": "Understand what is meant identity and access management and the difference between authentication,...",
+    "pubDate": "2025-12-25T14:11:14.000Z",
+    "url": "https://dev.to/aws-builders/secure-identity-and-access-management-with-aws-iam-2c8g",
+    "source": "Dev.to",
+    "tags": [
+      "architecture",
+      "aws",
+      "security"
+    ]
+  },
+  {
+    "title": "Manage Message Queues Using Amazon SQS",
+    "description": "Queues are where your architecture tells the truth. Not in the slide deck, not in the Jira ticket. In...",
+    "pubDate": "2025-12-24T17:05:46.000Z",
+    "url": "https://dev.to/aws-builders/manage-message-queues-using-amazon-sqs-1dcd",
+    "source": "Dev.to",
+    "tags": [
+      "queue",
+      "sqs",
+      "aws",
+      "pubsub"
+    ]
+  },
+  {
+    "title": "Lego City: How to Build Anything Without It Falling Over",
+    "description": "Modern software is too complex to be managed by human memory alone. If you want to build a system...",
+    "pubDate": "2025-12-20T12:38:04.000Z",
+    "url": "https://dev.to/yashvikothari/lego-city-how-to-build-anything-without-it-falling-over-4c01",
+    "source": "Dev.to",
+    "tags": [
+      "cloud",
+      "webdev",
+      "security",
+      "devops"
+    ]
+  },
+  {
+    "title": "Stop Thinking in Endpoints. Start Thinking in Data Flows: A Security-First View of Node.js",
+    "description": "For security-minded developers, Node.js is less about routes and controllers and more about tracing data through asynchronous flows.",
+    "pubDate": "2025-12-20T01:56:57.000Z",
+    "url": "https://yashvikothari.hashnode.dev/stop-thinking-in-endpoints-start-thinking-in-data-flows-a-security-first-view-of-nodejs",
+    "source": "Hashnode",
+    "tags": [
+      "Node.js",
+      "Security",
+      "Software Engineering",
+      "software development",
+      "JavaScript"
+    ]
+  },
+  {
+    "title": "KalaKraft Workplace Office in CSS Art Form",
+    "description": "This is a submission for Frontend Challenge: Office Edition, CSS Art: Office Culture. ...",
+    "pubDate": "2025-07-27T12:24:11.000Z",
+    "url": "https://dev.to/yashvikothari/kalakraft-dreamy-office-in-css-art-2ahm",
+    "source": "Dev.to",
+    "tags": [
+      "frontendchallenge",
+      "devchallenge",
+      "css",
+      "workplace"
+    ]
+  },
+  {
+    "title": "Amazon Q in Action ! Pacman Inspired game deployed",
+    "description": "Building a Pac-Man Inspired Game with Amazon Q CLI By Yashvi Kothari Published: June 27,...",
+    "pubDate": "2025-06-27T18:19:02.000Z",
+    "url": "https://dev.to/aws-builders/amazon-q-in-action-pacman-inspired-game-deployed-555m",
+    "source": "Dev.to",
+    "tags": [
+      "amazonqcli",
+      "gamechallenge",
+      "awschallenge",
+      "q"
+    ]
+  },
+  {
+    "title": "Using Pulumi IaC to deploy NextJs static website with AWS S3 and EC2",
+    "description": "This is a submission for the Pulumi Deploy and Document Challenge: Fast Static Website...",
+    "pubDate": "2025-04-05T19:28:35.000Z",
+    "url": "https://dev.to/aws-builders/using-pulumi-iac-to-deploy-nextjs-static-website-with-aws-s3-and-ec2-50n9",
+    "source": "Dev.to",
+    "tags": [
+      "devchallenge",
+      "pulumichallenge",
+      "webdev",
+      "cloud"
+    ]
+  },
+  {
+    "title": "WeCoded Landing Page Celebrate in Code",
+    "description": "This is a submission for the WeCoded Challenge: Celebrate in Code My WeCoded Landing...",
+    "pubDate": "2025-03-31T13:56:03.000Z",
+    "url": "https://dev.to/yashvikothari/wecoded-landing-page-celebrate-in-code-1f9o",
+    "source": "Dev.to",
+    "tags": [
+      "devchallenge",
+      "wecoded",
+      "dei",
+      "webdev"
+    ]
+  },
+  {
+    "title": "How to Integrate a Jenkins CI CD Pipeline with Code Signing Certificate",
+    "description": "integrate Jenkins CI/CD pipeline with code signing certificates for secure software release for development and testing cloud devsecops Yashvi Kothari",
+    "pubDate": "2025-03-25T10:11:10.000Z",
+    "url": "https://yashvikothari.hashnode.dev/code-signing-in-jenkins-ci-cd",
+    "source": "Hashnode",
+    "tags": [
+      "yashvikothari",
+      "yashvi kothari",
+      "cloud security engineer",
+      "Jenkins",
+      "ci-cd",
+      "codesigning",
+      "Certificate Authority",
+      "Devops",
+      "Cloud",
+      "cloud security",
+      "DevSecOps"
+    ]
+  },
+  {
+    "title": "EC2 Key Pair Generate",
+    "description": "Activity: Create Key Pair ABC Company is in the process of migrating part of their...",
+    "pubDate": "2025-03-17T17:56:50.000Z",
+    "url": "https://dev.to/aws-builders/ec2-key-pair-generate-3dpo",
+    "source": "Dev.to",
+    "tags": [
+      "aws",
+      "ec2",
+      "keypair",
+      "pem"
+    ]
+  },
+  {
+    "title": "AWS S3 System Design Concepts",
+    "description": "AWS S3 (Simple Storage Service) is a cornerstone of cloud storage, offering a vast, scalable, and...",
+    "pubDate": "2025-01-12T19:10:23.000Z",
+    "url": "https://dev.to/aws-builders/aws-s3-system-design-concepts-49n6",
+    "source": "Dev.to",
+    "tags": [
+      "aws",
+      "s3",
+      "systemdesign",
+      "data"
+    ]
+  },
+  {
+    "title": "Monitor Your Static App memory usage EC2 Instances with Prometheus and Grafana",
+    "description": "This blog post will guide you through setting up Prometheus and Grafana on a launched Ubuntu EC2...",
+    "pubDate": "2025-01-12T18:57:30.000Z",
+    "url": "https://dev.to/aws-builders/monitor-your-static-app-memory-usage-ec2-instances-with-prometheus-and-grafana-21ln",
+    "source": "Dev.to",
+    "tags": [
+      "aws",
+      "prometheus",
+      "monitoring",
+      "grafana"
+    ]
+  },
+  {
+    "title": "IAM Deep Dive: AWS Security SCS-C02 Exam Prep 1",
+    "description": "** 1. What is Identity and Access Management? ** A service/system that protects your...",
+    "pubDate": "2024-09-29T20:10:10.000Z",
+    "url": "https://dev.to/aws-builders/iam-deep-dive-aws-security-scs-c02-exam-prep-1-5e33",
+    "source": "Dev.to",
+    "tags": [
+      "iam",
+      "awsiam",
+      "awssecurity",
+      "scsc02"
+    ]
+  },
+  {
+    "title": "AWS DevOps Projects List 2024",
+    "description": "Here are some mini projects and exercises related to various areas in DevOps, SRE, Platform...",
+    "pubDate": "2024-05-31T00:00:00.000Z",
+    "url": "https://dev.to/aws-builders/aws-devops-projects-list-2024-41fn",
+    "source": "Dev.to",
+    "tags": [
+      "devops",
+      "docker",
+      "kubernetes",
+      "aws"
+    ]
+  },
+  {
+    "title": "CD Putting it All Together",
+    "description": "Imagine Yashvi and Mishi are new joiners at an e-commerce company. They are part of a team...",
+    "pubDate": "2024-05-29T09:35:54.000Z",
+    "url": "https://dev.to/aws-builders/cd-putting-it-all-together-2fji",
+    "source": "Dev.to",
+    "tags": [
+      "aws",
+      "devops",
+      "cloud",
+      "security"
+    ]
+  },
+  {
+    "title": "Dive into Linux Working",
+    "description": "Let's dive into Linux Working Understanding the Linux Operating System: A Deep Dive ...",
+    "pubDate": "2024-05-25T23:06:00.000Z",
+    "url": "https://dev.to/aws-builders/dive-into-linux-working-474p",
+    "source": "Dev.to",
+    "tags": []
+  },
+  {
+    "title": "AWS CI CD SETUP",
+    "description": "Yashvi Kothari , a DevOps, Cloud Infrastructure Security Architect and DevSecOps Engineer, and cool...",
+    "pubDate": "2024-05-23T21:01:40.000Z",
+    "url": "https://dev.to/aws-builders/aws-ci-cd-setup-35li",
+    "source": "Dev.to",
+    "tags": [
+      "awsdevops",
+      "cloudsecurity",
+      "cicd"
+    ]
+  },
+  {
+    "title": "Terraform",
+    "description": "Everything was done manually before Infrastructure as Code came into the picture.Any component that helps to run application is Infrastructure Engineering.",
+    "pubDate": "2024-04-11T17:34:37.000Z",
+    "url": "https://yashvikothari.hashnode.dev/terraform",
+    "source": "Hashnode",
+    "tags": []
+  },
+  {
+    "title": "From Chaos to Continuity: Just DevOps Thing",
+    "description": "DevOps skills and technologies across open source, Azure, and AWS platforms. Learn more on software development.",
+    "pubDate": "2024-03-17T22:59:55.000Z",
+    "url": "https://yashvikothari.hashnode.dev/from-chaos-to-continuity-just-devops-thing",
+    "source": "Hashnode",
+    "tags": [
+      "Devops",
+      "Devops articles",
+      "azure-devops",
+      "aws devops"
+    ]
+  },
+  {
+    "title": "Linux CLI Handson 1",
+    "description": "Learning CLI fundamentals will help in getting 1000 times more productive . Why start Linux CLI ? Usually work using CLI with servers. Actual Machines,php…",
+    "pubDate": "2023-04-22T19:26:27.000Z",
+    "url": "https://yashvikothari.hashnode.dev/linux-cli-handson-1",
+    "source": "Hashnode",
+    "tags": [
+      "Linux",
+      "Ubuntu",
+      "cli"
+    ]
+  },
+  {
+    "title": "Prevent Route53 Domain Expiration: Lesson Learned from Hotstar",
+    "description": "Are you worried about domain expiration? Learn from Hotstar's mistake and find out how to prevent it in this article. Discover the tools,tech and services",
+    "pubDate": "2023-02-17T14:13:20.000Z",
+    "url": "https://yashvikothari.hashnode.dev/prevent-route53-domain-expiration-lesson-learned-from-hotstar",
+    "source": "Hashnode",
+    "tags": [
+      "route53",
+      "AWS",
+      "cloud security",
+      "hotstar",
+      "domain"
+    ]
+  },
+  {
+    "title": "Creating and Interacting with a Lightsail Instance",
+    "description": "Personal Note: I've been in technical and fictional writing since long and sharing my thoughts, and I've experimented with various platforms like…",
+    "pubDate": "2023-01-10T17:10:03.000Z",
+    "url": "https://yashvikothari.hashnode.dev/creating-and-interacting-with-a-lightsail-instance",
+    "source": "Hashnode",
+    "tags": [
+      "AWS",
+      "#Lightsail",
+      "WordPress"
+    ]
+  },
+  {
+    "title": "Learning CSS",
+    "description": "mark 4 ctd: 3 ways of doing CSS: 1. 2.targeting html tag by style as attribute 3.by creating stylesheet externally. style.css and linking it verify…",
+    "pubDate": "2023-01-10T16:34:01.000Z",
+    "url": "https://yashvikothari.hashnode.dev/learning-css",
+    "source": "Hashnode",
+    "tags": [
+      "iwritecode",
+      "WeMakeDevs",
+      "neogcamp"
+    ]
+  },
+  {
+    "title": "Learning HTML5/CSS 3 to make Component Library",
+    "description": "There are fewer concepts and more keyword-based coding. This is the nature of HTML/CSS, that you need to know the right keyword. Therefore, we will do an…",
+    "pubDate": "2023-01-07T22:38:11.000Z",
+    "url": "https://yashvikothari.hashnode.dev/learning-html5css-3-to-make-component-library",
+    "source": "Hashnode",
+    "tags": [
+      "iwritecode",
+      "neogcamp",
+      "WeMakeDevs",
+      "HTML5"
+    ]
+  },
+  {
+    "title": "Development Setup",
+    "description": "signin github.com download git download VSCode download Github Desktop Be ready with Netlify signin add VS code Plugins: I have to add: TODO Highlight…",
+    "pubDate": "2023-01-07T14:40:18.000Z",
+    "url": "https://yashvikothari.hashnode.dev/development-setup",
+    "source": "Hashnode",
+    "tags": [
+      "markThree",
+      "iwritecode",
+      "neogcamp",
+      "WeMakeDevs"
+    ]
+  }
+]

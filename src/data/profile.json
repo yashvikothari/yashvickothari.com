@@ -1,0 +1,44 @@
+{
+  "name": "Yashvi Kothari",
+  "headline": "AWS Cloud Ops, DevOps, Cloud Security & DevSecOps",
+  "tagline": "Don't just read my resume, see how I solve cloud problems.",
+  "email": "contact@yashvickothari.com",
+  "availability": "Open to Cloud Ops Remote and technical writing projects.",
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com/yashvikothari" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/yashvikothari" },
+    { "label": "LinkedIn Newsletter", "href": "https://www.linkedin.com/newsletters/cloudquest-in-action-7302387454626394113/" },
+    { "label": "AWS Builder Center", "href": "https://builder.aws.com/community/@yashvikothari?tab=articles" },
+    { "label": "X (@mycrxn)", "href": "https://x.com/mycrxn" },
+    { "label": "Dev.to", "href": "https://dev.to/yashvikothari" },
+    { "label": "Hashnode", "href": "https://hashnode.com/@yashvikothari" },
+    { "label": "Medium", "href": "https://medium.com/@yashvikothari" }
+  ],
+  "pillars": [
+    {
+      "title": "Cloud Operations",
+      "summary": "Multi-cloud day-2 ops across AWS, Azure, and OCI: backups, patching, monitoring, cost optimization, and uptime."
+    },
+    {
+      "title": "Cloud Security & SIEM",
+      "summary": "IAM boundaries, GuardDuty, Sentinel, CSPM/CWPP posture management, and event-driven auto-remediation."
+    },
+    {
+      "title": "DevOps & DevSecOps",
+      "summary": "Terraform IaC, Kubernetes, Helm, GitHub Actions OIDC, and shift-left scanning with Semgrep and OWASP ZAP."
+    },
+    {
+      "title": "Technical Writing",
+      "summary": "Hands-on labs, architecture breakdowns, and incident playbooks on AWS Builder Center and CloudQuest in Action."
+    }
+  ],
+  "education": {
+    "credential": "B.E. ICT",
+    "school": "Adani University",
+    "year": "2022"
+  },
+  "volunteering": [
+    "AWS Community Builder (Cloud Operations)",
+    "Oracle University Community (Founding Member)"
+  ]
+}

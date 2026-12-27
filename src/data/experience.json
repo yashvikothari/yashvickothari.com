@@ -1,0 +1,78 @@
+[
+  {
+    "role": "DevOps Engineer",
+    "org": "Confidential (Early-Stage Platform)",
+    "start": "Dec 2026",
+    "end": "Present",
+    "points": [
+      "Managing multi-environment Kubernetes clusters (dev, stage, prod) and Helm chart deployments.",
+      "Configuring Traefik ingress routing, automated ACME DNS-01 SSL certificates, and disaster recovery backups.",
+      "Supporting cloud infrastructure reliability, observability, and analytics storage operations."
+    ]
+  },
+  {
+    "role": "Cloud & DevOps Solutions Consultant",
+    "org": "Independent / Confidential",
+    "start": "Dec 2025",
+    "end": "Apr 2026",
+    "points": [
+      "Led GCP-to-AWS migration for production APIs and web workloads using Amazon ECS (Fargate), ECR, S3, and ALB with auto-healing.",
+      "Migrated GitHub Actions CI/CD pipelines using IAM OIDC role assumption and automated EC2/Linux patching with AWS Systems Manager.",
+      "Built reusable Terraform VPC modules (public/private subnets, NAT Gateway, route tables), VPC Flow Logs, and CloudWatch health alerts."
+    ]
+  },
+  {
+    "role": "Cloud Ops Engineer",
+    "org": "ACT Gujarat (Words Worth - English Language System)",
+    "start": "Apr 2025",
+    "end": "Nov 2025",
+    "points": [
+      "Handled PostgreSQL backup, restore, cross-version migrations, and query tuning for 90+ GB production databases.",
+      "Managed 30+ cloud VMs, domain transfers, DigitalOcean DNS, NGINX reverse proxies, SSL renewals, and PM2 Node.js services.",
+      "Built Prometheus, Grafana, and Netdata monitoring PoCs, along with AWS vs DigitalOcean TCO trade-offs and storage cost-saving reports."
+    ]
+  },
+  {
+    "role": "Cloud Security Engineer",
+    "org": "Infotechtion",
+    "start": "Jun 2024",
+    "end": "Mar 2025",
+    "points": [
+      "Built Azure DevOps CI/CD pipelines for microservices and integrated Semgrep, OWASP ZAP, SonarQube, and GitHub Advanced Security.",
+      "Hardened Azure identity and network posture using Entra ID Conditional Access, PIM, RBAC, Azure Firewall, NSGs, Private Endpoints, Defender for Cloud, and Microsoft Sentinel.",
+      "Configured Microsoft Purview sensitivity labels, DLP policies, SharePoint permission testing, and PowerShell automation for PFX certificates and governance workflows."
+    ]
+  },
+  {
+    "role": "AWS DevOps Engineer",
+    "org": "ABK CloudTech Labs",
+    "start": "Apr 2024",
+    "end": "Jun 2024",
+    "points": [
+      "Provisioned AWS infrastructure (EKS clusters, node pools, VPC, RDS, EC2, ALB) using Terraform, Docker, Kubernetes, and Helm charts.",
+      "Set up automated CI/CD pipelines and observability PoCs using Prometheus, Grafana, Kubernetes SD auto-discovery, and Slack alerts.",
+      "Delivered AWS cost optimization, EC2/RDS/SLA calculators, Linux OS/RBAC hardening, and client architecture proposals."
+    ]
+  },
+  {
+    "role": "Associate Security Analyst",
+    "org": "Eventus Security",
+    "start": "Aug 2022",
+    "end": "Jan 2024",
+    "points": [
+      "Implemented CSPM, CWPP, and container/workload security across AWS, Azure, and OCI using Trend Micro Cloud One, Orca Security, Prisma Cloud, and Wazuh SIEM.",
+      "Automated Trend Cloud One network security deployments via AWS CloudFormation, integrated Azure AD SSO/SAML, and managed Linux/Windows hardening.",
+      "Built security PoCs, HLD/LLD/SOW documentation, and JS/Python automation scripts for cloud security gap reporting."
+    ]
+  },
+  {
+    "role": "Cloud Infrastructure Consultant",
+    "org": "Synoptek",
+    "start": "Jan 2022",
+    "end": "Jun 2022",
+    "points": [
+      "Managed customer cloud environments in Microsoft Azure and built Terraform PoCs for multi-VM provisioning with Azure AutoManage.",
+      "Executed Azure cloud cost optimization and storage tier management using Azure CLI, Storage Explorer, and Azure Pricing Calculator."
+    ]
+  }
+]

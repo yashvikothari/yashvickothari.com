@@ -1,0 +1,23 @@
+---
+import ProjectBrowser from '../components/ProjectBrowser.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import projects from '../data/projects.json';
+import type { Project } from '../lib/types';
+
+const items = projects as Project[];
+---
+
+<BaseLayout
+  title="Projects | Yashvi Kothari"
+  description="AWS, cloud security, and DevOps projects from Yashvi Kothari, with live apps, source, and writeups when they exist."
+>
+  <section class="mx-auto max-w-5xl px-5 py-14">
+    <h1 class="text-4xl font-semibold tracking-tight text-ink">Projects</h1>
+    <p class="mt-3 max-w-2xl text-muted">
+      Filter by AWS, cloud security, or DevOps. Buttons show up only when a project has that link.
+    </p>
+    <div class="mt-8">
+      <ProjectBrowser projects={items} />
+    </div>
+  </section>
+</BaseLayout>

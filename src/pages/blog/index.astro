@@ -1,0 +1,22 @@
+---
+import BlogBrowser from '../../components/BlogBrowser.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getWriting } from '../../lib/writing';
+
+const posts = await getWriting();
+---
+
+<BaseLayout
+  title="Blog | Yashvi Kothari"
+  description="Original notes plus writing from AWS Builder Center, Dev.to, Hashnode, Medium, and LinkedIn."
+>
+  <section class="mx-auto max-w-5xl px-5 py-14">
+    <h1 class="text-4xl font-semibold tracking-tight text-ink">Writing</h1>
+    <p class="mt-3 max-w-2xl text-muted">
+      Local essays and posts synced from other sites, newest first. External pieces open in a new tab.
+    </p>
+    <div class="mt-8">
+      <BlogBrowser posts={posts} />
+    </div>
+  </section>
+</BaseLayout>

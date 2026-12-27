@@ -1,0 +1,4 @@
+bucket_name          = "replace-with-a-globally-unique-bucket-name"
+github_repository    = "yashvikothari/yashvickothari.com"
+enable_custom_domain = false
+create_oidc_provider = true

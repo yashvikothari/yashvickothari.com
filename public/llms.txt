@@ -1,0 +1,66 @@
+# Yashvi Kothari
+
+> AWS Cloud Ops, DevOps, Cloud Security and DevSecOps. Technical writer. Site: https://yashvickothari.com
+
+## Profile
+
+- Name: Yashvi Kothari
+- Headline: AWS Cloud Ops, DevOps, Cloud Security & DevSecOps
+- Tagline: Don't just read my resume, see how I solve cloud problems.
+- Education: B.E. ICT, Adani University, 2022
+- Contact: contact@yashvickothari.com
+- Availability: Open to Cloud Ops Remote and technical writing projects.
+
+## Focus
+
+- Cloud Operations: multi-cloud day-2 ops across AWS, Azure, and OCI, including backups, patching, monitoring, cost, and uptime.
+- Cloud Security and SIEM: IAM boundaries, GuardDuty, Sentinel, CSPM/CWPP, and event-driven auto-remediation.
+- DevOps and DevSecOps: Terraform, Kubernetes, Helm, GitHub Actions OIDC, Semgrep, and OWASP ZAP.
+- Technical writing: hands-on labs, architecture notes, and incident playbooks on AWS Builder Center and CloudQuest in Action.
+
+## Projects
+
+- CareRadius: Care Network Resilience Engine. Families shortlist homes for ageing parents using drive times, overlap reach, and caregiver cancellation scenarios. https://careradius.amplify.app/
+- Phantom Guard: browser-only cloud security scanner for Terraform, Dockerfiles, and AWS IAM policies. Configs stay on the client. https://phantom-guard-yashvi.netlify.app/
+- AWS Event-Driven Auto-Remediation: Terraform, AWS Config, EventBridge, Lambda, and DynamoDB revoke exposed SSH (22) and RDP (3389) rules and write an audit log.
+- AWS Detection Engineering (Dual-Path Architecture): GuardDuty, CloudTrail, Security Lake, Athena, and EventBridge turn raw telemetry into alerts.
+- GeoGuard SecOps (CloudTrail Geo-Threat Atlas): Amazon Location Service, S3, and CloudFront map impossible travel and suspicious admin sessions.
+- Nexvion: end-to-end AI e-commerce DevOps platform on AWS with Terraform, Ansible, Docker, Kubernetes, Helm, Jenkins, Prometheus, and ELK.
+- The Yashvi Challenge: playable AWS incident response simulator for IAM, S3, and Kubernetes triage. https://yashvickothari.com/challenge/
+
+## Active certifications
+
+- AWS Certified Cloud Practitioner
+- Oracle Cloud Infrastructure Certified Architect Associate (1Z0-1072-26)
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+
+Verify links for these active credentials are on https://yashvickothari.com/resume/. Prior credentials are listed there separately and are not repeated here.
+
+## Community
+
+- AWS Community Builder (Cloud Operations)
+- Oracle University Community (Founding Member)
+
+## Socials
+
+- GitHub: https://github.com/yashvikothari (@yashvikothari)
+- LinkedIn: https://www.linkedin.com/in/yashvikothari
+- AWS Builder Center: https://builder.aws.com/community/@yashvikothari?tab=articles
+- X: https://x.com/mycrxn (@mycrxn)
+- Dev.to: https://dev.to/yashvikothari
+- Hashnode: https://hashnode.com/@yashvikothari
+- Medium: https://medium.com/@yashvikothari
+
+## Writing
+
+- Blog: https://yashvickothari.com/blog/
+- LinkedIn newsletter, CloudQuest in Action: https://www.linkedin.com/newsletters/cloudquest-in-action-7302387454626394113/
+
+## Site
+
+- Home: https://yashvickothari.com/
+- Projects: https://yashvickothari.com/projects/
+- Resume: https://yashvickothari.com/resume/
+- Challenge: https://yashvickothari.com/challenge/

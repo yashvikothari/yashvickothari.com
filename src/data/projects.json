@@ -1,0 +1,86 @@
+[
+  {
+    "title": "CareRadius: Care Network Resilience Engine",
+    "badge": "AWS Amplify Hackathon",
+    "category": "AWS",
+    "featured": true,
+    "summary": "Helps families shortlist homes for ageing parents by modelling real drive times, overlap reach zones, and rush-hour caregiver cancellation scenarios.",
+    "tech": ["AWS Amplify", "Amazon Location Service", "DynamoDB", "Kiro", "CloudOps"],
+    "liveUrl": "https://careradius.amplify.app/",
+    "githubUrl": "https://github.com/yashvikothari/careradius",
+    "articleUrl": "https://builder.aws.com/project/3NI79t2x4dwsnijKbmN04Q7euaj/careradius-why-a-10-minute-hospital-drive-can-still-fail-your-family-built-on-aws-amplify",
+    "youtubeId": "VPXxogLYGcE"
+  },
+  {
+    "title": "Phantom Guard: Browser-Only Cloud Security Scanner",
+    "badge": "Zero-Backend Security Tool",
+    "category": "Cloud Security",
+    "featured": true,
+    "summary": "Zero-backend client-side security scanner for Terraform, Dockerfiles, and AWS IAM policies that flags least-privilege risks without uploading user configs.",
+    "tech": ["Cloud Security", "Terraform", "IAM", "Kiro", "Browser-Local"],
+    "liveUrl": "https://phantom-guard-yashvi.netlify.app/",
+    "githubUrl": "https://github.com/yashvikothari",
+    "articleUrl": "https://builder.aws.com/content/3LyCDYS3qDqdtYIJ3gho7aZ8OEx/how-i-built-a-browser-only-cloud-security-scanner-with-kiro",
+    "youtubeId": "Zj5cjHX-nhM"
+  },
+  {
+    "title": "AWS Event-Driven Auto-Remediation",
+    "badge": "AWS 4x4 Security Highlight",
+    "category": "Cloud Security",
+    "featured": true,
+    "summary": "Serverless security automation using Terraform, AWS Config, EventBridge, Lambda, and DynamoDB to automatically revoke exposed SSH (22) and RDP (3389) rules with audit logging.",
+    "tech": ["Terraform", "AWS Config", "EventBridge", "AWS Lambda", "DynamoDB"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/yashvikothari/aws-event-driven-auto-remediation",
+    "articleUrl": "https://builder.aws.com/content/3M2ntHzrHIyqfjmJFqczEYLI0ns/how-i-built-aws-security-auto-remediation-with-terraform",
+    "youtubeId": ""
+  },
+  {
+    "title": "AWS Detection Engineering: Dual-Path Architecture",
+    "badge": "AWS Community Builder Spotlight",
+    "category": "Cloud Security",
+    "featured": false,
+    "summary": "End-to-end threat detection pipeline turning raw AWS telemetry into actionable alerts using GuardDuty, CloudTrail, Security Lake, Athena, and EventBridge.",
+    "tech": ["GuardDuty", "CloudTrail", "Security Lake", "Amazon Athena", "EventBridge"],
+    "liveUrl": "",
+    "githubUrl": "",
+    "articleUrl": "https://builder.aws.com/content/3KoeaHI0OJDIT4hxNZwzGFYPjAQ/aws-detection-engineering-build-smarter-threat-detection-with-guardduty-cloudtrail-and-security-lake",
+    "youtubeId": ""
+  },
+  {
+    "title": "GeoGuard SecOps: CloudTrail Geo-Threat Atlas",
+    "badge": "AWS Builder Center Challenge",
+    "category": "AWS",
+    "featured": false,
+    "summary": "Interactive geospatial threat map detecting impossible travel and suspicious administrative sessions using Amazon Location Service, S3, and CloudFront.",
+    "tech": ["Amazon Location Service", "CloudTrail", "S3", "CloudFront", "SecOps"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/yashvikothari/aws-location-cloudtrail-threat-map",
+    "articleUrl": "https://builder.aws.com/project/3LS4mXjXXujUve6Tes4IKlAaLBJ/cloudtrail-geo-threat-atlas-spotting-impossible-travel-with-amazon-location-service",
+    "youtubeId": "v1ptkiyzCBk"
+  },
+  {
+    "title": "Nexvion: End-to-End AI E-Commerce DevOps Platform",
+    "badge": "DevOps Architecture",
+    "category": "DevOps",
+    "featured": false,
+    "summary": "Full-stack DevOps monorepo on AWS EC2 Ubuntu 24.04 LTS integrating IaC, configuration management, CI/CD, Kubernetes orchestration, and observability.",
+    "tech": ["Terraform", "Ansible", "Docker", "Kubernetes", "Helm", "Jenkins", "Prometheus", "ELK"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/yashvikothari/ai-ecommerce-devops",
+    "articleUrl": "https://www.linkedin.com/pulse/week-11-12-devops-project-ai-powered-e-commerce-delivery-kothari-migxe",
+    "youtubeId": ""
+  },
+  {
+    "title": "The Yashvi Challenge: AWS Incident Response Simulator",
+    "badge": "Interactive Simulator",
+    "category": "Cloud Security",
+    "featured": true,
+    "summary": "Playable cloud security simulator covering IAM privilege escalation, S3 data exfiltration, and Kubernetes breakout triage workflows.",
+    "tech": ["Incident Response", "IAM", "S3", "EKS", "GuardDuty"],
+    "liveUrl": "/challenge",
+    "githubUrl": "",
+    "articleUrl": "https://sites.google.com/view/yashvikotharicloudsecops/",
+    "youtubeId": ""
+  }
+]

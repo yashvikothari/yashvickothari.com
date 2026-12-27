@@ -1,0 +1,58 @@
+[
+  {
+    "name": "AWS Certified Cloud Practitioner",
+    "issuer": "Amazon Web Services",
+    "status": "active",
+    "issued": "Dec 2022 (Renewed - Valid till Nov 2028)",
+    "verifyUrl": "https://www.credly.com/badges/db727ca5-b332-4bfa-97fc-36c6b252da6d"
+  },
+  {
+    "name": "Oracle Cloud Infrastructure Certified Architect Associate (1Z0-1072-26)",
+    "issuer": "Oracle",
+    "status": "active",
+    "issued": "Oct 2026 (Valid till Oct 2028)",
+    "verifyUrl": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=CBFACD2373E078E4AA74980A2D81DF2A0085FFCF9732B0A116A58C05F8BD9E4B"
+  },
+  {
+    "name": "Microsoft Certified: Security Operations Analyst Associate (SC-200)",
+    "issuer": "Microsoft",
+    "status": "active",
+    "issued": "Dec 2022 (Valid till Dec 2027)",
+    "verifyUrl": "https://learn.microsoft.com/en-us/users/iyashvikothari/credentials/824d0030e0b1b589"
+  },
+  {
+    "name": "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
+    "issuer": "Microsoft",
+    "status": "active",
+    "issued": "Sep 2022",
+    "verifyUrl": "https://www.credly.com/badges/87fb8bb7-a60c-421b-a3c3-e717bd0333b7"
+  },
+  {
+    "name": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+    "issuer": "Microsoft",
+    "status": "active",
+    "issued": "Jul 2022",
+    "verifyUrl": "https://www.credly.com/badges/7cee77b5-abd5-404b-bea8-0a3d6e4891fe"
+  },
+  {
+    "name": "Oracle Cloud Infrastructure 2023 Security Professional (1Z0-1104-23)",
+    "issuer": "Oracle",
+    "status": "prior",
+    "issued": "Aug 2023 - Aug 2025",
+    "verifyUrl": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=3B0AFE599CFA5C8757805C31A50A928AAB3AE44DDE1E62F566D0230EF33DCA21"
+  },
+  {
+    "name": "Oracle Cloud Infrastructure 2023 Architect Professional (1Z0-997-23)",
+    "issuer": "Oracle",
+    "status": "prior",
+    "issued": "Aug 2023 - Aug 2025",
+    "verifyUrl": "https://media.licdn.com/dms/image/v2/D4D2DAQHxdM9pPXOS2g/profile-treasury-image-shrink_8192_8192/profile-treasury-image-shrink_8192_8192/0/1695575027694?e=1798966800&v=beta&t=Gy3hVdMVvhHD8eT2JyHehTk0Em_J1-BPkZeBNk6mQXg"
+  },
+  {
+    "name": "Oracle Cloud Infrastructure 2023 Foundations Associate (1Z0-1085-23)",
+    "issuer": "Oracle",
+    "status": "prior",
+    "issued": "Jun 2023 - Jun 2025",
+    "verifyUrl": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=E6C72AFC0906B61362E6AC9D5B0AB0E5D086D2223BD951C430506B762C7E33D3"
+  }
+]

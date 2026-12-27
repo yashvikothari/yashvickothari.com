@@ -1,0 +1,34 @@
+[
+  {
+    "title": "How I Built a Browser-Only Cloud Security Scanner with Kiro",
+    "description": "Architectural breakdown of Phantom Guard, a zero-backend client-side scanner for Terraform, Dockerfiles, and AWS IAM policies.",
+    "pubDate": "2026-11-20T00:00:00.000Z",
+    "url": "https://builder.aws.com/content/3LyCDYS3qDqdtYIJ3gho7aZ8OEx/how-i-built-a-browser-only-cloud-security-scanner-with-kiro",
+    "source": "AWS Builder Center",
+    "tags": ["Cloud Security", "Kiro", "Terraform", "IAM"]
+  },
+  {
+    "title": "How I Built AWS Security Auto-Remediation with Terraform",
+    "description": "Event-driven security automation using AWS Config, EventBridge, Lambda, and DynamoDB to revoke exposed SSH and RDP security group rules.",
+    "pubDate": "2026-11-15T00:00:00.000Z",
+    "url": "https://builder.aws.com/content/3M2ntHzrHIyqfjmJFqczEYLI0ns/how-i-built-aws-security-auto-remediation-with-terraform",
+    "source": "AWS Builder Center",
+    "tags": ["AWS", "Terraform", "Auto-Remediation", "Cloud Security"]
+  },
+  {
+    "title": "AWS Detection Engineering: Build Smarter Threat Detection with GuardDuty, CloudTrail & Security Lake",
+    "description": "Dual-path threat detection architecture combining GuardDuty, CloudTrail, Security Lake, Athena, and EventBridge.",
+    "pubDate": "2026-11-05T00:00:00.000Z",
+    "url": "https://builder.aws.com/content/3KoeaHI0OJDIT4hxNZwzGFYPjAQ/aws-detection-engineering-build-smarter-threat-detection-with-guardduty-cloudtrail-and-security-lake",
+    "source": "AWS Builder Center",
+    "tags": ["AWS", "GuardDuty", "CloudTrail", "Detection Engineering"]
+  },
+  {
+    "title": "Week 11-12 DevOps Project: AI-Powered E-Commerce Delivery (Nexvion)",
+    "description": "Building a full DevOps delivery pipeline on AWS EC2 with Terraform, Ansible, Docker, Jenkins, Kubernetes, Helm, Prometheus, and ELK.",
+    "pubDate": "2026-10-20T00:00:00.000Z",
+    "url": "https://www.linkedin.com/pulse/week-11-12-devops-project-ai-powered-e-commerce-delivery-kothari-migxe",
+    "source": "LinkedIn",
+    "tags": ["DevOps", "Kubernetes", "Terraform", "CI/CD"]
+  }
+]

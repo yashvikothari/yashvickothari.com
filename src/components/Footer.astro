@@ -1,0 +1,35 @@
+---
+import profile from '../data/profile.json';
+import type { Profile } from '../lib/types';
+
+interface Props {
+  tone?: 'paper' | 'soc';
+}
+
+const { tone = 'paper' } = Astro.props;
+const data = profile as Profile;
+const dark = tone === 'soc';
+---
+
+<footer class:list={['border-t', dark ? 'border-white/10 text-slate-300' : 'border-line text-muted']}>
+  <div class="mx-auto flex max-w-5xl flex-col gap-4 px-5 py-10 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <p class:list={['text-sm font-semibold', dark ? 'text-white' : 'text-ink']}>{data.name}</p>
+      <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        {
+          data.socials.map((social) => (
+            <li>
+              <a href={social.href} class="underline decoration-accent underline-offset-4" rel="noopener noreferrer">
+                {social.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mt-3 text-sm">
+        <a class="underline decoration-accent underline-offset-4" href={`mailto:${data.email}`}>{data.email}</a>
+      </p>
+    </div>
+    <p class:list={['max-w-sm text-sm', dark ? 'text-slate-200' : 'text-ink']}>{data.availability}</p>
+  </div>
+</footer>
