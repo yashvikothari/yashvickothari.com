@@ -1,5 +1,19 @@
 [
   {
+    "title": "The AI Operating System: 99 Prompts From Top Creators That Will Save You 20 Hours a Week",
+    "description": "Most people use AI like a glorified search engine. They ask mediocre questions, get generic answers, and wonder why the machine feels&#x2026;Continue reading on Medium »",
+    "pubDate": "2026-11-16T20:54:21.000Z",
+    "url": "https://medium.com/@yashvikothari/the-ai-operating-system-99-prompts-from-top-creators-that-will-save-you-20-hours-a-week-0ab4f0d752df",
+    "source": "Medium",
+    "tags": [
+      "personal-development",
+      "artificial-intelligence",
+      "writing-prompts",
+      "productivity",
+      "software-development"
+    ]
+  },
+  {
     "title": "The pipeline is the perimeter. Securing your production VPC means nothing if your build server holds plaintext secrets. Read my guide on CI/CD & PaaS security: https://dev.to/yashvikothari/cicd-and-paas-security-preventing-credential-theft-bok",
     "description": "CI/CD and PaaS Security: Preventing Credential Theft ...",
     "pubDate": "2026-11-13T21:12:05.000Z",
@@ -104,6 +118,20 @@
       "System administration",
       "Linux",
       "Bash"
+    ]
+  },
+  {
+    "title": "A Job Title Rents Authority. A Public Repository Owns It: Chanakya’s Playbook for Engineers.",
+    "description": "What a 2,300-Year-Old Strategist Taught Me About Cloud Operations and Building in PublicAt 11:45 PM, after three hours of untangling a broken Terraform state and tightening an overly permissive AWS IAM policy, the...",
+    "pubDate": "2026-11-01T23:56:50.000Z",
+    "url": "https://medium.com/@yashvikothari/a-job-title-rents-authority-a-public-repository-owns-it-chanakyas-playbook-for-engineers-f64858dd90d6",
+    "source": "Medium",
+    "tags": [
+      "chanakya",
+      "build-in-public",
+      "cloud-security",
+      "cloud-computing",
+      "devops"
     ]
   },
   {
@@ -224,6 +252,90 @@
     ]
   },
   {
+    "title": "Day 64: Fix Python App Deployed on Kubernetes Cluster.A Real DevOps Troubleshooting Story",
+    "description": "Your Kubernetes Deployment can be perfectly configured and still fail to run your application.That sounds strange until you understand one thing:Kubernetes doesn’t know what you intended to deploy.It only knows what...",
+    "pubDate": "2026-10-17T20:01:02.000Z",
+    "url": "https://blog.devops.dev/day-64-fix-python-app-deployed-on-kubernetes-cluster-a-real-devops-troubleshooting-story-35e79bdf052d",
+    "source": "Medium",
+    "tags": [
+      "kubernetes",
+      "devops",
+      "cloud-computing",
+      "linux",
+      "python"
+    ]
+  },
+  {
+    "title": "Day 63: Deploy Iron Gallery App on Kubernetes",
+    "description": "100 Days of DevOpsYour Kubernetes Pod is running.The deployment looks healthy.Everything seems fine.But can anyone actually access your application?This is where Kubernetes stops being a collection of YAML files and...",
+    "pubDate": "2026-10-12T21:11:02.000Z",
+    "url": "https://blog.devops.dev/day-63-deploy-iron-gallery-app-on-kubernetes-50c581c0f584",
+    "source": "Medium",
+    "tags": [
+      "devops",
+      "cloud-computing",
+      "linux",
+      "docker",
+      "kubernetes"
+    ]
+  },
+  {
+    "title": "Day 61: Init Containers in Kubernetes",
+    "description": "Your application container shouldn’t have to do everything.Imagine deploying an application that needs a configuration file before it can start.But there’s a problem.You can’t modify the application image.You could...",
+    "pubDate": "2026-10-07T21:16:01.000Z",
+    "url": "https://blog.devops.dev/day-61-init-containers-in-kubernetes-a8ef9f1f8e9a",
+    "source": "Medium",
+    "tags": [
+      "containers",
+      "kubernetes",
+      "devops",
+      "cloud-computing",
+      "linux"
+    ]
+  },
+  {
+    "title": "Day 62: Manage Secrets in Kubernetes.Stop Hardcoding Passwords Like It’s 2005",
+    "description": "Your application needs credentials.A database password.An API key.A software license.The easiest mistake?Putting it directly inside your Kubernetes YAML file.It works.Until it doesn’t.Because anything stored in plain...",
+    "pubDate": "2026-10-06T21:06:01.000Z",
+    "url": "https://blog.devops.dev/day-62-manage-secrets-in-kubernetes-stop-hardcoding-passwords-like-its-2005-66ba69893070",
+    "source": "Medium",
+    "tags": [
+      "linux",
+      "containers",
+      "kubernetes",
+      "devops",
+      "cloud-computing"
+    ]
+  },
+  {
+    "title": "Day 60: Persistent Volumes in Kubernetes.How Kubernetes Keeps Your Data Alive.",
+    "description": "A container can disappear in seconds.Your data shouldn’t.That is one of the most important ideas behind persistent storage in Kubernetes.In Day 60 of the 100 Days of DevOps, we work with Kubernetes Persistent...",
+    "pubDate": "2026-10-03T21:11:01.000Z",
+    "url": "https://blog.devops.dev/day-60-persistent-volumes-in-kubernetes-how-kubernetes-keeps-your-data-alive-6956d2258902",
+    "source": "Medium",
+    "tags": [
+      "persistent-volume",
+      "devops",
+      "linux",
+      "containers",
+      "kubernetes"
+    ]
+  },
+  {
+    "title": "7 Fun Pattern Activities for Preschoolers That Build Early Math Skills",
+    "description": "Pattern recognition is one of those early math skills that can look incredibly simple on the surface.Red, blue, red, blue… what comes next?But for young children, noticing patterns is about much more than choosing...",
+    "pubDate": "2026-10-02T06:56:58.000Z",
+    "url": "https://medium.com/@yashvikothari/7-fun-pattern-activities-for-preschoolers-that-build-early-math-skills-e215ee8923e3",
+    "source": "Medium",
+    "tags": [
+      "kindergarten",
+      "parenting",
+      "early-learning",
+      "preschool",
+      "math"
+    ]
+  },
+  {
     "title": "29 Notable Cloud & DevOps Professionals from India to Follow in 2026",
     "description": "India has one of the world's largest and fastest-growing cloud, DevOps, Kubernetes, and cloud-native...",
     "pubDate": "2026-09-29T20:36:01.000Z",
@@ -234,6 +346,34 @@
       "devops",
       "linux",
       "kubernetes"
+    ]
+  },
+  {
+    "title": "Day 59: Troubleshoot Deployment issues in Kubernetes.How",
+    "description": "Day 59: Troubleshoot Deployment issues in Kubernetes.How to Fix a Redis Deployment Stuck in ContainerCreatingA Kubernetes application can go down without a complicated bug.Sometimes, the entire incident is caused by...",
+    "pubDate": "2026-09-26T20:46:01.000Z",
+    "url": "https://blog.devops.dev/day-59-troubleshoot-deployment-issues-in-kubernetes-how-fb8b6d74ad86",
+    "source": "Medium",
+    "tags": [
+      "kubernetes",
+      "devops",
+      "docker",
+      "linux",
+      "cloud-computing"
+    ]
+  },
+  {
+    "title": "Day 58: Deploy Grafana on Kubernetes Cluster",
+    "description": "Your application is running.Your pods are healthy.Your services are responding.But can you actually see what is happening?That is where observability tools like Grafana become valuable.For Day 58 of my 100 Days of...",
+    "pubDate": "2026-09-23T07:59:37.000Z",
+    "url": "https://blog.devops.dev/day-58-deploy-grafana-on-kubernetes-cluster-127209f34ea2",
+    "source": "Medium",
+    "tags": [
+      "docker",
+      "linux",
+      "kubernetes",
+      "devops",
+      "grafana"
     ]
   },
   {
