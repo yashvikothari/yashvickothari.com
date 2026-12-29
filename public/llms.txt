@@ -8,7 +8,7 @@
 - Headline: AWS Cloud Ops, DevOps, Cloud Security & DevSecOps
 - Tagline: Don't just read my resume, see how I solve cloud problems.
 - Education: B.E. ICT, Adani University, 2022
-- Contact: contact@yashvickothari.com
+- Contact: yashvikothari@outlook.com
 - Availability: Open to Cloud Ops Remote and technical writing projects.
 
 ## Focus
